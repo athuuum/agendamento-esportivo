@@ -6,7 +6,7 @@ public class Court
 {
     public Guid Id { get; set; }
     public string Name { get; set; } = string.Empty;
-    public SportType SportType { get; set; }
+    public List<SportType> SportTypes { get; set; } = new List<SportType>();
     public decimal DayHourlyRate { get; set; }
     public decimal NightHourlyRate { get; set; }
     public decimal WeekendSurchargePercent { get; set; }

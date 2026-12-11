@@ -86,6 +86,7 @@ Inicie o container (mapeado na porta `1435` para evitar conflito com instâncias
 docker compose up -d
 ```
 
+> **Inicialização automática no build:** em modo `Debug`, o `AgendamentoEsportivo.Api.csproj` executa `docker compose up -d` automaticamente antes de cada compilação. Para isso funcionar, basta estar com o **Docker Desktop aberto**
 ### 2. Configurar e executar a API
 
 Configure a connection string usando `dotnet user-secrets` (os valores ficam fora do repositório):
@@ -99,6 +100,12 @@ Execute a API:
 ```powershell
 dotnet run --project AgendamentoEsportivo.Api
 ```
+
+> **Migrations automáticas em Desenvolvimento:** ao iniciar a API em `Development`, o `Program.cs` executa `db.Database.Migrate()` automaticamente — criando o banco de dados (caso ainda não exista) e aplicando todas as migrations pendentes. Não é necessário rodar `dotnet ef database update` manualmente. Ao alterar entidades ou configurações do EF Core, basta gerar a nova migration com:
+>
+> ```powershell
+> dotnet ef migrations add NomeDaMigration --project AgendamentoEsportivo.Api
+> ```
 
 - API: `http://localhost:5181`
 - Documentação interativa (Scalar): `http://localhost:5181/scalar/v1`
