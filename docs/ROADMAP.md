@@ -45,7 +45,7 @@
 
 ## Sprint 1: Gestão de Quadras (CRUD Base)
 
-- [ ] **1.1** `[API]` [Criar entidade `Court` e gerar a primeira Migration](./tasks/1.1.md) — ⬜ Não completo
+- [x] **1.1** `[API]` [Criar entidade `Court` e gerar a primeira Migration](./tasks/1.1.md) — ✅ Finalizado
 - [ ] **1.2** `[API]` [Criar DTOs, validadores e endpoints CRUD de `Court` (com soft delete)](./tasks/1.2.md) — ⬜ Não completo
 - [ ] **1.3** `[WEB]` [Criar layout base, rotas e página de listagem de quadras](./tasks/1.3.md) — ⬜ Não completo
 - [ ] **1.4** `[WEB]` [Criar formulário/modal de cadastro e edição de quadras](./tasks/1.4.md) — ⬜ Não completo
