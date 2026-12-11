@@ -23,8 +23,13 @@
     <PackageReference Include="Scalar.AspNetCore" Version="3.4.4" />
   </ItemGroup>
 
-  <Target Name="EnsureSqlServerRunning" BeforeTargets="Run" Condition="'$(Configuration)' == 'Debug'">
+  <!-- Ensures SQL Server via Docker is running before building -->
+  <Target Name="EnsureSqlServerRunning" BeforeTargets="Build" Condition="'$(Configuration)' == 'Debug'">
+    <Exec Command="docker info" IgnoreExitCode="true" StandardOutputImportance="low" StandardErrorImportance="low">
+      <Output TaskParameter="ExitCode" PropertyName="DockerExitCode" />
+    </Exec>
+    <Error Condition="'$(DockerExitCode)' != '0'" Text="Docker Desktop isn't running. Open Docker Deskand try to build again." />
     <Exec Command="docker compose up -d" WorkingDirectory="$(MSBuildProjectDirectory)\.." />
   </Target>
-    
+
 </Project>
