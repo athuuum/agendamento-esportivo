@@ -495,3 +495,6 @@ dist-ssr/
 .env.local
 .env.*.local
 !.env.example
+
+# Documentation
+docs/

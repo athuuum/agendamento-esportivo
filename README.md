@@ -132,19 +132,4 @@ npm run dev
 | `GET` | `/scalar/v1` | Interface interativa da documentação OpenAPI (apenas em `Development`) |
 | `GET` | `/openapi/v1.json` | Especificação OpenAPI em JSON (apenas em `Development`) |
 
-## Progresso do Desenvolvimento
 
-Acompanhamento completo em [docs/ROADMAP.md](./docs/ROADMAP.md).
-
-- **Sprint 0 — Setup do Projeto** *(em andamento)*
-  - [ ] 0.1 Inicializar Git, `.gitignore` e solution
-  - [x] 0.2 Configurar Entity Framework Core com SQL Server
-  - [x] 0.3 Configurar OpenAPI + Scalar
-  - [x] 0.4 Configurar política de CORS
-  - [x] 0.5 Configurar FluentValidation e tratamento global de erros (`ProblemDetails`)
-  - [x] 0.6 Configurar stack base do Frontend
-- **Sprint 1 — Gestão de Quadras (CRUD Base):** planejada
-- **Sprint 2 — Agendamento e Regras de Negócio:** planejada
-- **Sprint 3 — Cancelamento e Bloqueios Administrativos:** planejada
-- **Sprint 4 — Refinamento, Testes de Integração e UX:** planejada
-- **Sprint 5 — Autenticação e Perfis (JWT):** planejada
